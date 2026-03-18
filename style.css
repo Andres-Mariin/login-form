@@ -1,0 +1,134 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html{
+    background-color: white;
+    /*background: linear-gradient(to bottom, black, white);*/
+}
+
+body{
+    max-width: 900px;
+    min-height: 100vh; /*permite que la altura del body ocupe toda la pantalla 
+                        por pequeño que sea el contenido*/
+    margin: auto;
+    background: linear-gradient(to bottom, black, white); /*efecto degradado*/
+    /*border: solid 1px white;*/
+}
+
+main{
+    max-width: 100%;
+    /*border: solid 1px black;*/
+    padding: 3%;
+}
+
+h1{
+    max-width: 50%;
+    margin: auto;
+    margin-top: 8%;
+    margin-bottom: 5%;
+    padding: 2%;
+    text-align: center;
+    /*border: solid 1px black;*/
+    color: white;
+    text-decoration: underline;
+}
+
+section{
+    margin: auto;
+    max-width: 70%;
+    border: solid 2px blueviolet;
+    border-radius: 10px;
+    padding: 5%;
+    text-align: center;
+    margin-bottom: 1%;
+    background-color: black;
+}
+
+label {
+    display: flex;
+    margin: auto;
+    max-width: 90%;
+    justify-content: space-between; /*permite ubicar un elemento a la derecha y otro a la izquierda con espacio entre ellos*/
+    padding: 1%;
+    margin-bottom: 10px;
+    /*border: solid 1px black;*/
+    color: white;
+    text-decoration: underline;
+}
+
+input{
+    width: 70%;
+    border-radius: 5px;
+}
+
+.contenedorBoton1{
+    max-width: 68%;
+    margin-left: auto;
+    padding: 3px;
+    /*border: solid 1px white;*/
+    display: flex;
+}
+
+
+.boton1{
+    margin-right: auto;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.contenedorBoton2{
+    max-width: 70%;
+    margin: auto;
+    /*border: solid 1px black;*/
+    display: flex;
+    padding: 3px;
+    margin-bottom: 3%;
+}
+
+.boton2{
+    margin-left: auto;
+    padding: 8px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    body{
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    main{
+        max-width: 100%;
+        padding: 0;
+    }
+
+}
+
+@media (max-width:768px) {
+    section{
+        max-width: 95%;
+        padding: 15% 0 15% 0;
+    }
+}
+
+@media (max-width: 768px) {
+    h1{
+        max-width: 95%;
+        margin-top: 20%;
+        margin-bottom: 15%;
+    }
+}
+
+
+        
+
+
+
+
